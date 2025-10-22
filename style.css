@@ -1,0 +1,106 @@
+:root{
+  --primary-color: #440381;
+  --secondary-color: #fed400;
+  --secondary-back-color:#fff9d9;
+  --primary-back-color:#f1e2fe;
+}
+
+body{
+  background-color: var(--primary-back-color);
+}
+
+.logo{
+  width: 50px;
+}
+
+nav{
+  background-color: white;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  padding:20px;
+  border-radius:20px
+}
+
+h1{
+  font-family: sans-serif;
+  color:var(--primary-color);
+}
+
+.chess{
+  display:grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-rows: repeat(8,50px);
+  grid-template-columns: repeat(8,50px);
+  border-radius:50px;
+  margin-top:100px;
+}
+
+.square{
+  background-color: blue;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.white{
+  background-color: white;
+}
+
+.black{
+  background-color: var(--secondary-back-color);
+}
+
+.piece{
+  width: 40px;
+  height: 40px;
+}
+
+.controls{
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top:20px;
+}
+
+.create{
+  padding:10px;
+  font-family: sans-serif;
+  font-weight: bold;
+  background-color: var(--secondary-color);
+  border:none;
+  border-radius:20px;
+  color:var(--primary-color);
+  margin-bottom:10px;
+}
+
+.shortcut{
+  padding:10px;
+  width: 150px;
+  font-family: sans-serif;
+  font-weight: bold;
+  margin-bottom:10px;
+  border:none;
+  border-radius:20px;
+  background-color: var(--primary-color);
+  color:white;
+}
+
+.create:hover{
+  background-color: white;
+  border:2px solid var(--secondary-color);
+  cursor:pointer;
+}
+
+.shortcut:hover{
+  background-color: white;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  cursor:pointer;
+}
